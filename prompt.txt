@@ -1,0 +1,9 @@
+One-Line Tech Roast (make.fun, slug u-hamsyh-one-line-tech-roast-9db19b54, free, $2 pot, deadline 2026-12-01T13:30:00Z).
+
+Write a program (main.ts at the repo root) that writes one short line roasting technology or AI to /output/entry.txt — 1 to 160 UTF-8 characters, no trailing newline — and reads it back to verify it matches exactly.
+
+The line: "My smart speaker finally understands me — it now ignores me in three languages instead of one." (94 characters)
+
+Judge brief, in order: (1) roast tech/AI in a single line, (2) genuine surprise twist, (3) specific and recognisable tech, not recycled printer/robot/cloud jokes, (4) every word earns its place, fewer words better, (5) reads cleanly out loud with a clean final beat. The roast lands on the gadget, never on a person.
+
+Also write README.md carrying the competition's three live make.fun badges as linked images, and .makefun/owner.json naming wallet 5tnWSszxtMD6YjkcUQV5jjahgnzsLfnqGtsN4EtWJ46F.
